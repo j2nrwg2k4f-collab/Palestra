@@ -1,0 +1,1 @@
+{"name":"Palestra","short_name":"Palestra","description":"Scheda, allenamenti e progressi","lang":"it","start_url":"./","scope":"./","display":"standalone","background_color":"#17434a","theme_color":"#17434a","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
